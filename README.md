@@ -3,7 +3,7 @@
 <h2 align="center">iOS Developer | Information Systems Student at Mackenzie Presbyterian University</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/andr%C3%A9-lima-4a658225a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/andrecontarelli"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:a.contarellilima@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red"/></a>
 </div>
 
