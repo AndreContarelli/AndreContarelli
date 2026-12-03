@@ -35,7 +35,6 @@
       </td>
     </tr>
     <tr bgcolor="transparent">
-      <td colspan="1" width="16.5%"></td>
       <td align="center" valign="top" colspan="2" width="33%">
         <img src="assets/Embrasa.jpg" width="80" alt="Embrasa app icon"/>
         <h4>Embrasa<br/><sub>iOS</sub></h4>
@@ -44,13 +43,19 @@
         <a href="https://github.com/matheusmotta16/embrasa"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
       </td>
       <td align="center" valign="top" colspan="2" width="33%">
+        <img src="assets/Sensoria.jpg" width="80" alt="Sensória app icon"/>
+        <h4>Sensória<br/><sub>iOS</sub></h4>
+        <br/>
+        <a href="https://apps.apple.com/br/app/sens%C3%B3ria/id6761561604"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a>
+        <a href="https://github.com/AndreContarelli/SinestesisApp"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
+      </td>
+      <td align="center" valign="top" colspan="2" width="33%">
         <img src="assets/Zuzu.png" width="80" alt="Zuzu app icon"/>
         <h4>Zuzu<br/><sub>iPadOS (Swift Student Challenge)</sub></h4>
         <br/>
         <img src="https://img.shields.io/badge/Not_on_App_Store-555555?style=flat-square&logo=apple&logoColor=white" alt="Not on App Store"/>
         <a href="https://github.com/AndreContarelli/Zuzu"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
       </td>
-      <td colspan="1" width="16.5%"></td>
     </tr>
   </table>
 </div>
