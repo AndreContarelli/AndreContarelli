@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0052CC,100:FA7343&height=240&section=header&text=Andr%C3%A9%20Contarelli%20&fontSize=50&fontColor=fff">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,65:22C55E,100:FFFFFF&height=240&section=header&text=Andr%C3%A9%20Contarelli%20&fontSize=50&fontColor=fff&stroke=14532D&strokeWidth=1">
 
 <h2 align="center">iOS Developer | Information Systems Student at Mackenzie Presbyterian University</h2>
 
@@ -93,4 +93,4 @@
     style="display:inline-block; vertical-align: middle;"
   />
 </div>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0052CC,100:FA7343&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,65:22C55E,100:FFFFFF&height=100&section=footer"/>
