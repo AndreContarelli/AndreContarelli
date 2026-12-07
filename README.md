@@ -17,7 +17,7 @@
         <h4>Reef<br/><sub>macOS/iOS</sub></h4>
         <br/>
         <a href="https://apps.apple.com/br/app/reef-reference-library/id6800039120?l=en-GB&mt=12"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a>
-        <img src="https://img.shields.io/badge/Private_Repo-555555?style=flat-square&logo=github&logoColor=white" alt="Private Repo"/>
+        <a href="https://github.com/JoaoPioltini/reef-showcase"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
       </td>
       <td align="center" valign="top" colspan="2" width="33%">
         <img src="assets/Trevi.jpg" width="80" alt="Trevi app icon"/>
